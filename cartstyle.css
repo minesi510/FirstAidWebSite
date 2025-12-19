@@ -1,0 +1,235 @@
+/* General Reset */
+body, h1, h2, h3, p, ul, li, a {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d32f2f;
+    color: #fff;
+    padding: 10px 20px;
+  }
+  
+  header .logo h1 {
+    font-size: 24px;
+  }
+
+  /* Header Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo img {
+    width: 50px; /* Adjust the size of the logo */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Add space between the logo and text */
+  }
+  
+  .logo h1 {
+    font-size: 24px;
+    color: #fff;
+  }
+  
+  header nav ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  header nav ul li {
+    margin-left: 20px;
+  }
+  
+  header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  #cartIcon {
+    font-size: 18px;
+    position: relative;
+    text-decoration: none;
+    color: #fff; /* or your theme color */
+  }
+  
+  #cartCount {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+  }
+
+/* Menu Bar */
+.menu-bar {
+    background: #E8F5E9;
+    padding: 10px 20px;
+  }
+  
+  .menu-bar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .menu-bar a {
+    text-decoration: none;
+    color: #0A8F08;
+    font-weight: 500;
+  }
+  
+  /* Main Content */
+  .shopping-cart {
+    padding: 40px 20px;
+    background: #FAFAFA;
+  }
+  
+  .shopping-cart h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .shopping-cart p {
+    margin-bottom: 30px;
+    color: #777;
+  }
+  
+  .cart-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* Cart Table */
+  .cart-table {
+    flex: 2;
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .cart-table th, .cart-table td {
+    text-align: left;
+    padding: 15px;
+  }
+  
+  .cart-table th {
+    background: #FFD600;
+    color: black;
+  }
+  
+  .cart-table td {
+    border-top: 1px solid #eee;
+  }
+  
+  .cart-table button {
+    background: #0A8F08;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .cart-footer {
+    text-align: right;
+    margin-top: 20px;
+    margin-right: 20px;
+  }
+  
+  #payNowBtn {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  #payNowBtn:hover {
+    background-color: #218838;
+  }
+  
+
+   /* Footer Section */
+footer {
+    background-color: #d32f2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  footer .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  
+  footer .footer-column {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  footer .footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  
+  footer .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  footer .footer-column ul li {
+    margin-bottom: 8px;
+  }
+  
+  footer .footer-column ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  footer .footer-column ul li a:hover {
+    color: #ffe0e0;
+  }
+  
+  footer .social-icon ul {
+    display: flex;
+    gap: 10px;
+  }
+  
+  footer .social-icon ul li a {
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease;
+  }
+  
+  footer .social-icon ul li a:hover {
+    color: #ffe0e0;
+  }
+  

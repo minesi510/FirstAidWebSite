@@ -1,0 +1,210 @@
+/* General Reset */
+body, h1, h2, h3, p, ul, li, a {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d32f2f;
+    color: #fff;
+    padding: 10px 20px;
+  }
+  
+  header .logo h1 {
+    font-size: 24px;
+  }
+
+  /* Header Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo img {
+    width: 50px; /* Adjust the size of the logo */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Add space between the logo and text */
+  }
+  
+  .logo h1 {
+    font-size: 24px;
+    color: #fff;
+  }
+  
+  header nav ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  header nav ul li {
+    margin-left: 20px;
+  }
+  
+  header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  #cartIcon {
+    font-size: 18px;
+    position: relative;
+    text-decoration: none;
+    color: #fff; /* or your theme color */
+  }
+  
+  #cartCount {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+  }
+  
+
+/* Order Completed Section */
+.order-completed {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-completed h1 {
+    color: #333;
+}
+
+.order-completed p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Order Summary Section below Order Completed */
+.order-summary {
+    background-color: white;
+    width: 80%; /* Set the width of the order summary */
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styling inside Order Summary */
+.order-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.order-summary th, .order-summary td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.order-summary th {
+    background-color: #f0f0f0;
+}
+
+.total {
+    font-weight: bold;
+    font-size: 20px;
+    color: #2f6200;
+}
+
+/* Download Invoice Button */
+.download-btn {
+    background-color: #ffcc00;
+    color: #333;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background-color: #e6b800;
+}
+
+
+  /* Footer Section */
+footer {
+    background-color: #d32f2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  footer .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  
+  footer .footer-column {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  footer .footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  
+  footer .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  footer .footer-column ul li {
+    margin-bottom: 8px;
+  }
+  
+  footer .footer-column ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  footer .footer-column ul li a:hover {
+    color: #ffe0e0;
+  }
+  
+  footer .social-icon ul {
+    display: flex;
+    gap: 10px;
+  }
+  
+  footer .social-icon ul li a {
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease;
+  }
+  
+  footer .social-icon ul li a:hover {
+    color: #ffe0e0;
+  }
+  

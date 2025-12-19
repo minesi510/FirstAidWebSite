@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>උපකරණ කළමනාකරණය - දිවිරැකුම</title>
+  <link rel="stylesheet" href="ManageItemsStyle.css">
+</head>
+<body>
+
+<header class="admin-header">
+  <div class="logo">
+    <img src="E:\Downloads\Minesi\Final Project\FirstAidWebSite\Images\pngtree-hands-holding-heart-icon-png-image_4657509 (1).png" alt="Logo" class="logo-img">
+    <h1>Admin Panel - උපකරණ පාලනය</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="AdminPage.html">මුල් පිටුව</a></li>
+      <li><a href="ManageUsers.html">පරිශීලකයන්</a></li>
+      <li><a href="ManageOrders.html">ඇණවුම්</a></li>
+      <li><a href="ManageItems.html" class="active">ප්‍රථමාධාර උපකරණ</a></li>
+      <li><a href="LoginForm.html">පිටවීම</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="admin-dashboard">
+  <h2>ප්‍රථමාධාර උපකරණ පාලනය</h2>
+
+  <div class="table-container">
+    <table class="item-table">
+      <thead>
+        <tr>
+          <th>අයිතම අංකය</th>
+          <th>නම</th>
+          <th>මිල (රු.)</th>
+          <th>ඉතුරු ගණන</th>
+          <th>ක්‍රියාමාර්ග</th>
+        </tr>
+      </thead>
+
+      <tbody id="itemsTableBody">
+        <!-- Items will load here dynamically -->
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+
+<!-- Edit Modal Popup -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h3>අයිතමය වෙනස් කරන්න</h3>
+        <form id="editItemForm">
+            <label for="editItemId">අයිතම අංකය</label>
+            <input type="text" id="editItemId" readonly>
+
+            <label for="editItemName">නම</label>
+            <input type="text" id="editItemName" required>
+
+            <label for="editItemPrice">මිල</label>
+            <input type="number" id="editItemPrice" required>
+
+            <label for="editQuantity">ප්‍රමාණය</label>
+            <input type="number" id="editQuantity" required>
+
+            <button type="submit">සුරකින්න</button>
+        </form>
+    </div>
+</div>
+
+
+
+<footer class="admin-footer">
+  <p>© 2025 දිවිරැකුම - Admin Panel</p>
+</footer>
+
+<script src="ManageItemsScript.js"></script>
+
+</body>
+</html>

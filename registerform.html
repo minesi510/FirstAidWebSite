@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register Form</title>
+  <link rel="stylesheet" href="registerstyle.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="Images/pngtree-hands-holding-heart-icon-png-image_4657509 (1).png" alt="Logo">
+      <h1>දිවිරැකුම</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="RegisterForm.html" id="registerLink">ලියාපදිංචි වීම</a></li>
+        <li><a href="LoginForm.html" id="loginLink">පිවිසුම</a></li>
+        <li><a href="HomePage.html" id="homeLink">මුල් පිටුව</a></li>
+        <li><a href="AboutPage.html" id="aboutLink">පිළිබඳව</a></li>
+        <li><a href="GuidePage.html" id="guideLink">මඟපෙන්වන්න</a></li>
+        <li><a href="resources.html" id="resourceLink">ප්‍රභව</a></li>
+        <li><a href="contact.html" id="contactLink">දුරකථන සම්බන්ධතා</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="login-container">
+    <h1>Register</h1>
+    <form id="registerForm" action="process-form.php" method="post" novalidate>
+
+      <div class="input-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter name" required>
+        <small class="error-message" id="name-error"></small>
+      </div>
+    
+      <div class="input-group">
+        <label for="contact_number">Contact Number</label>
+        <input type="text" id="contact_number" name="contact_number" placeholder="Enter contact number" required>
+        <small class="error-message" id="contact_number-error"></small>
+      </div>
+    
+      <div class="input-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter email" required>
+        <small class="error-message" id="email-error"></small>
+      </div>
+    
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Create a password" required>
+        <small class="error-message" id="password-error"></small>
+      </div>
+    
+      <div class="input-group">
+        <label for="confirm_password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm_password" placeholder="Confirm password" required>
+        <small class="error-message" id="confirm-password-error"></small>
+      </div>
+    
+      <button type="submit">Register</button>
+      <p id="status-message"></p>
+    </form>
+    
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <div class="footer-logo">
+          <a href="index.html">
+            <img src="assets/images/logo1.jpg" width="110" height="66" alt="Logo">
+          </a>
+        </div>
+        <p>
+          "සන්සුන්ව සිටින්න, ඔබේ ආරක්ෂාව අපේ අභිමානයයි. 'දිවිරැකුම' යනු ජීවිත බේරා ගැනීම සඳහා ඔබේ අත්වැලක් ලෙස සෑදී ඇති විශ්වාසවන්ත මිතුරෙකි."
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#about">පිළිබඳව</a></li>
+          <li><a href="#menu">මිලදී ගන්න</a></li>
+          <li><a href="#gallery">ඡායාරූප</a></li>
+          <li><a href="#blog">ප්‍රභව</a></li>
+          <li><a href="#contact">දුරකථන සම්බන්ධතා</a></li>
+          <li><a href="#login">පිවිසුම</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Info</h3>
+        <ul>
+          <li><a href="tel:0412237606">041 223 7606</a></li>
+          <li><a href="mailto:minesi123@gmail.com">minesi123@gmail.com</a></li>
+          <li>Matara, Sri Lanka</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-icon">
+          <ul>
+            <li><a href="#"><i class="uil uil-facebook-f"></i></a></li>
+            <li><a href="#"><i class="uil uil-instagram"></i></a></li>
+            <li><a href="#"><i class="uil uil-github-alt"></i></a></li>
+            <li><a href="#"><i class="uil uil-youtube"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="registerscript.js"></script>
+</body>
+</html>

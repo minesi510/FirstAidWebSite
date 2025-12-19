@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>පරිශීලක කළමනාකරණය - දිවිරැකුම</title>
+  <link rel="stylesheet" href="ManageOrdersStyle.css">
+</head>
+<body>
+
+<header class="admin-header">
+  <div class="logo">
+    <img src="E:\Downloads\Minesi\Final Project\FirstAidWebSite\Images\pngtree-hands-holding-heart-icon-png-image_4657509 (1).png" alt="Logo" class="logo-img">
+    <h1>Admin Panel - පරිශීලකයන් කළමනාකරණය</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="AdminPage.html">මුල් පිටුව</a></li>
+      <li><a href="ManageUsers.html" class="active">පරිශීලකයන්</a></li>
+      <li><a href="ManageOrders.html">ඇණවුම්</a></li>
+      <li><a href="manageFirstAid.html">ප්‍රථමාධාර උපකරණ</a></li>
+      <li><a href="LoginForm.html">පිටවීම</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="admin-dashboard">
+    <h2>ඇණවුම් පාලනය</h2>
+  
+    <div class="table-container">
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>ඇණවුම් අංකය</th>
+            <th>පාරිභෝගිකයාගේ නම</th>
+            
+            <th>මුළු මුදල (රු.)</th>
+            <th>තත්ත්වය</th>
+            <th>ක්‍රියාමාර්ග</th>
+          </tr>
+        </thead>
+
+        <tbody id="ordersTableBody">
+            <!-- Orders will load here dynamically -->
+          <!-- Add more orders dynamically -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Edit Modal Popup -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>ඇණවුම සංස්කරණය කරන්න</h2>
+      <form id="editOrderForm">
+        <input type="hidden" id="editOrderId">
+        
+        <label for="editCustomerName">පාරිභෝගිකයාගේ නම:</label>
+        <input type="text" id="editCustomerName" required>
+  
+        <label for="editAmount">මුළු මුදල (රු.):</label>
+        <input type="number" id="editAmount" required>
+  
+        <button type="submit">සංශෝධනය කරන්න</button>
+      </form>
+    </div>
+  </div>
+  
+  
+  <footer class="admin-footer">
+    <p>© 2025 දිවිරැකුම - Admin Panel</p>
+  </footer>
+  <script src="ManageOrdersScript.js"></script>
+  </body>
+  </html>

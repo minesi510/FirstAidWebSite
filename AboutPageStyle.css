@@ -1,0 +1,279 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  /* Header Styles */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d32f2f;
+    color: #fff;
+    padding: 10px 20px;
+  }
+  
+  header .logo h1 {
+    font-size: 24px;
+  }
+
+  /* Header Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo img {
+    width: 50px; /* Adjust the size of the logo */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Add space between the logo and text */
+  }
+  
+  .logo h1 {
+    font-size: 24px;
+    color: #fff;
+  }
+  
+  
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 20px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+  
+  nav ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .hero h2 {
+    font-size: 2.5rem;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+  }
+  
+  .hero .cta-button {
+    display: inline-block;
+    background-color:#FFC107;
+    color: black;
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+  }
+  
+  .hero .cta-button:hover {
+    background-color:#e0a800;
+  }
+  
+  /* About Section */
+  #about {
+    padding: 40px 20px;
+    background-color: #fff;
+  }
+  
+  #about h2 {
+    font-size: 2rem;
+    color:black;
+  }
+  
+  #about ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  #about ul li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  #about ul li strong {
+    color:black;
+  }
+  
+  #about p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-top: 20px;
+  }
+  
+  /* Footer Section */
+footer {
+  background-color: #d32f2f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+footer .footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+footer .footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+footer .footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer .footer-column ul li {
+  margin-bottom: 8px;
+}
+
+footer .footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer .footer-column ul li a:hover {
+  color: #ffe0e0;
+}
+
+footer .social-icon ul {
+  display: flex;
+  gap: 10px;
+}
+
+footer .social-icon ul li a {
+  font-size: 20px;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+footer .social-icon ul li a:hover {
+  color: #ffe0e0;
+}
+
+  
+  /* Navigation Styling */
+  nav {
+    position: sticky;
+    top: 0;
+    background-color: #d32f2f;
+    z-index: 1000;
+  }
+  
+  nav ul {
+    padding: 10px 0;
+    margin: 0;
+  }
+  
+  nav ul li a {
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+  }
+  
+  nav ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Section Styling */
+  section {
+    padding: 50px 20px;
+  }
+  
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color:white;
+  }
+  
+  section p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+  
+  .guide-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .guide-item {
+    background-color: #ecf0f1;
+    padding: 20px;
+    margin: 10px;
+    width: 30%;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .guide-item h3 {
+    font-size: 1.5rem;
+    color: #2980b9;
+  }
+  
+  .guide-item p {
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .guide-item a {
+    font-size: 1rem;
+    color: #2980b9;
+    text-decoration: none;
+  }
+  
+  .guide-item a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .guide-item {
+      width: 45%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .guide-item {
+      width: 100%;
+    }
+  }
+  

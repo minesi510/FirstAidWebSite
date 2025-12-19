@@ -1,0 +1,217 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    padding-bottom: 50px; /* To ensure content doesn't overlap with footer */
+}
+
+/* Header Section */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d32f2f;
+    color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+header .logo h1 {
+    font-size: 24px;
+    color: #fff;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #ffcccb;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+}
+
+.content {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    font-size: 1.0rem;
+    margin-bottom: 5px;
+   
+}
+
+section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+ul li ul {
+    list-style: circle;
+    padding-left: 20px;
+}
+
+/* Checklist */
+.checklist h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #333;
+}
+
+.checklist ol {
+    margin: 0;
+    padding-left: 20px;
+    list-style: decimal;
+}
+
+.checklist li {
+    margin: 10px 0;
+}
+
+/* Image Styling */
+.image {
+    display: block;
+    max-width: 150px;
+    margin: 20px auto;
+}
+
+/* Footer Section */
+footer {
+    background-color: #d32f2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+footer .footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+footer .footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+footer .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer .footer-column ul li {
+    margin-bottom: 8px;
+}
+
+footer .footer-column ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer .footer-column ul li a:hover {
+    color: #ffe0e0;
+}
+
+footer .social-icon ul {
+    display: flex;
+    gap: 10px;
+}
+
+footer .social-icon ul li a {
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+footer .social-icon ul li a:hover {
+    color: #ffe0e0;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    header nav ul li {
+        margin-left: 0;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .checklist ol {
+        padding-left: 15px;
+    }
+
+    section h2 {
+        font-size: 1.2rem;
+    }
+
+    section h4 {
+        font-size: 1rem;
+    }
+}

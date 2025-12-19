@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="Si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>දිවිරැකුම</title>
+  <link rel="stylesheet" href="HomePageStyle.css">
+
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <img src="E:\Downloads\Minesi\Final Project\FirstAidWebSite\Images\pngtree-hands-holding-heart-icon-png-image_4657509 (1).png">
+      <h1>දිවිරැකුම</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="AboutPage.html" id="aboutLink">පිළිබඳව</a></li>
+        <li><a href="GuidePage.html" id="guideLink">මඟපෙන්වන්න</a></li>
+        <li><a href="resources.html" id="resourceLink">ප්‍රභව</a></li>
+        <li><a href="contact.html" id="contactLink">දුරකථන සම්බන්ධතා</a></li>
+        <li><a href="LoginForm.html" id="loginLink">පිවිසුම</a></li>
+        <li>
+          <a href="cart.html" id="cartIcon">
+            🛒 <span id="cartCount">0</span>
+          </a>
+        </li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <body>
+  
+
+  <main>
+    <div class="bill-container">
+      <h2>ගෙවූ නිෂ්පාදන:</h2>
+      <table id="billTable" border="1" cellpadding="10" cellspacing="0" style="margin: 0 auto;">
+        <thead>
+          <tr>
+            <th>නිෂ්පාදනය</th>
+            <th>ඒකක මිල</th>
+            <th>ප්‍රමාණය</th>
+            <th>එකතුව</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Product items will be loaded here -->
+        </tbody>
+      </table>
+
+      <h2 style="margin-top: 30px;">මුළු ගෙවීම් මුදල:</h2>
+      <p id="finalTotal">රු. 0.00</p>
+
+      <a href="HomePage.html" class="home-btn">🏠 මුල් පිටුවට</a>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Load cart items
+      const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+      const tableBody = document.querySelector('#billTable tbody');
+      
+      let totalCost = 0;
+
+      cartItems.forEach(item => {
+        const subtotal = item.price * item.quantity;
+        totalCost += subtotal;
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td>${item.name}</td>
+          <td>රු. ${item.price.toFixed(2)}</td>
+          <td>${item.quantity}</td>
+          <td>රු. ${(subtotal).toFixed(2)}</td>
+        `;
+        tableBody.appendChild(row);
+      });
+
+      // Display final total
+      const finalTotalEl = document.getElementById('finalTotal');
+      if (finalTotalEl) {
+        finalTotalEl.innerText = `රු. ${totalCost.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
+      }
+
+      // Optional: clear cart after displaying
+      localStorage.removeItem('cart');
+      localStorage.removeItem('paymentTotal');
+
+       // 👉 Automatically open the Print Dialog after short delay
+    setTimeout(() => {
+      window.print();
+    }, 1000); // 1 second delay
+  });
+   
+
+  </script>
+</body>
+</html>
+
+
+
+
+  <footer class="site-footer">
+    <div class="footer-container">
+        <!-- Column 1 -->
+        <div class="footer-column">
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="E:\Downloads\Minesi\Final Project\FirstAidWebSite\Images\pngtree-hands-holding-heart-icon-png-image_4657509 (1).png" width="110" height="66" alt="Logo">
+                </a>
+            </div>
+            <p>
+                "සන්සුන්ව සිටින්න, ඔබේ ආරක්ෂාව අපේ අභිමානයයි. 'දිවිරැකුම' යනු ජීවිත බේරා ගැනීම සඳහා ඔබේ අත්වැලක් ලෙස සෑදී ඇති විශ්වාසවන්ත මිතුරෙකි."
+            </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="AboutPage.html" id="aboutLink">පිළිබඳව</a></li>
+                <li><a href="GuidePage.html" id="guideLink">මඟපෙන්වන්න</a></li>
+                <li><a href="resources.html" id="resourceLink">ප්‍රභව</a></li>
+                <li><a href="contact.html" id="contactLink">දුරකථන සම්බන්ධතා</a></li>
+                <li><a href="LoginForm.html" id="loginLink">පිවිසුම</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul>
+                <li><a href="tel:0412237606">041 223 7606</a></li>
+                <li><a href="mailto:minesi123@gmail.com">minesi123@gmail.com</a></li>
+                <li>Matara, Sri Lanka</li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <div class="social-icon">
+                <ul>
+                    <li><a href="#"><i class="uil uil-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="uil uil-instagram"></i></a></li>
+                    <li><a href="#"><i class="uil uil-github-alt"></i></a></li>
+                    <li><a href="#"><i class="uil uil-youtube"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+  <script src="HomePageScript.js"></script>
+</body>
+</html>
